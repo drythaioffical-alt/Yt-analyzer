@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube Smart Notes</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+  <main class="app">
+
+    <header class="header">
+      <div class="brand">
+        <div class="logo">▶</div>
+        <div>
+          <h1>Smart Notes</h1>
+          <p>YouTube companion</p>
+        </div>
+      </div>
+      <span class="status" id="status">● Ready</span>
+    </header>
+
+    <section class="video-card">
+      <span class="eyebrow">CURRENT VIDEO</span>
+      <h2 id="videoTitle">Loading video...</h2>
+      <p id="videoStatus">Detecting YouTube video</p>
+    </section>
+
+    <section class="editor">
+      <div class="section-heading">
+        <h3>Quick note</h3>
+        <span class="timestamp" id="currentTime">00:00</span>
+      </div>
+
+      <textarea
+        id="noteInput"
+        placeholder="Write something important you learned..."
+        rows="4"
+      ></textarea>
+
+      <button id="addNote" class="primary-btn">
+        <span>＋</span> Save timestamped note
+      </button>
+    </section>
+
+    <section class="notes-section">
+      <div class="section-heading">
+        <div>
+          <h3>Your notes</h3>
+          <p id="noteCount">0 notes saved</p>
+        </div>
+
+        <button id="exportNotes" class="export-btn">
+          Export ↓
+        </button>
+      </div>
+
+      <div id="notesList" class="notes-list">
+        <div class="empty-state">
+          <div class="empty-icon">✎</div>
+          <h3>No notes yet</h3>
+          <p>Your timestamped notes will appear here.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>Made for focused learning</span>
+      <span>v1.0.0</span>
+    </footer>
+
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>
